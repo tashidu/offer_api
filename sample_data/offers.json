@@ -1,0 +1,114 @@
+{
+  "offers": [
+    {
+      "id": 8396,
+      "offerType": "CASHBACK",
+      "offerQualification": [
+        "TRANSACTION"
+      ],
+      "currency": "USD",
+      "eligibleSegments": [
+        "NEW"
+      ],
+      "targetLevel": "Merchant",
+      "targetCategories": {
+        "additionalProp1": {}
+      },
+      "targetMerchants": [
+        {
+          "id": 302,
+          "name": "Brit Waves",
+          "image": "https://test-cdn.pulseid.com/ZEysXngoFw/e39bf327-1118-4b4a-a892-13e0c6ab7cad.png",
+          "category": {
+            "name": "Fashion & Retail"
+          },
+          "website": "string",
+          "returnPeriod": "string"
+        }
+      ],
+      "minimumSpend": 100,
+      "rewardEveryTransaction": true,
+      "rewardFrequency": "EVERY",
+      "repeatFrequency": "ONCE",
+      "minimumTransactions": 0,
+      "customerRedemptionLimit": 0,
+      "spendTargetType": "string",
+      "targetSpendValue": 0,
+      "spendTransactionTargetType": "string",
+      "targetTransactionCount": 0,
+      "spendRewardLimit": 0,
+      "spendTxCountRewardLimit": 0,
+      "spendRepeatFrequency": "string",
+      "redemptionMechanism": "string",
+      "codeApplicability": "string",
+      "showSaveRewardLimit": true,
+      "rewardType": "FIXED",
+      "rewardValue": 20,
+      "maximumRewardValue": 0,
+      "rewardPointsPerAmount": 0,
+      "rewardCriteria": "TRANSACTION",
+      "rewardScheme": "CASHBACK",
+      "specificTxFrequency": "string",
+      "specificRewards": [
+        {
+          "count": 0,
+          "rewardValue": 0,
+          "maximumRewardValue": 0
+        }
+      ],
+      "validFrom": "2025-12-09T06:41:40.169Z",
+      "validFromUTC": "2024-11-07T18:30:00Z",
+      "validTo": "string",
+      "validToUTC": "2025-12-09T06:41:40.169Z",
+      "published": "2024-11-08T09:52:19Z",
+      "eligibleDays": [
+        "EVERYDAY"
+      ],
+      "salesChannel": "ALL",
+      "timezone": "Asia/Colombo",
+      "activationRequired": false,
+      "activationStatus": "string",
+      "activationExpiry": "string",
+      "remainingActivations": 0,
+      "countries": [
+        "ALL"
+      ],
+      "countryNames": [
+        "All"
+      ],
+      "cardProductTypes": [
+        "ALL"
+      ],
+      "tags": [
+        "string"
+      ],
+      "remarks": "string",
+      "trackingUrl": "https://test-external-distributor-api.pulseid.com/affiliate-redirect-url?offId=8396&affId=3&pubId=482",
+      "couponCode": "string",
+      "promoURL": "string",
+      "defaultLanguageCode": "en",
+      "defaultLanguageLabel": "English",
+      "defaultLanguageNative": "English",
+      "language": "en",
+      "title": "Get USD 20.00 Cashback Alienware",
+      "description": "<p>Cashback</p>",
+      "termsAndConditions": "<ul><li>This offer is only applicable to ABC merchant</li><li>Available in selected stores</li><li>This offer is valid per transaction while stock lasts</li><li>Please contact store staff for more details</li><li>Photos are for reference only</li><li>In case of any dispute, the decisions of ABC merchant reserves shall be final and conclusive.</li></ul>",
+      "tncURL": "",
+      "tncText": "",
+      "images": [
+        "string"
+      ],
+      "offerLogo": "string",
+      "fundingModel": "PRE",
+      "budget": 0,
+      "balanceBudget": 0,
+      "redemptionLimit": 0,
+      "redemptionsRemaining": 0,
+      "totalRedemptions": 0
+    }
+  ],
+  "totalCount": 1,
+  "pageCount": 1,
+  "limit": 20,
+  "page": 0
+}
